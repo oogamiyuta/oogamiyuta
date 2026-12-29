@@ -34,3 +34,8 @@ Windows向けの小さな業務・配信支援ツールをVB.NET (.NET 10 / WinF
 - 動作環境はWindows 10/11 (64bit) + .NET 10 Desktop Runtimeが基本です。
 
 不具合報告や要望は各リポジトリのIssueへお願いします。
+
+## 年末年始セット（2027年1月5日まで）
+
+- 配信者セット（告知ポスター工房＋切り抜きマーカー＋字幕辞書工房、単品合計2,940円→1,980円、2027年1月5日まで）: https://booth.pm/ja/items/9402077?utm_source=github&utm_medium=readme&utm_campaign=set20270105
+- 販売者・自宅サーバーセット（自宅サーバー構築パックStep1〜3＋外付けHDD索引台帳＋BOOTH売上台帳、単品合計3,940円→2,980円、2027年1月5日まで）: https://booth.pm/ja/items/9402110?utm_source=github&utm_medium=readme&utm_campaign=set20270105
